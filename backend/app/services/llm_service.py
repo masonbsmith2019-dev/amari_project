@@ -1,7 +1,7 @@
 from openai import OpenAI
 from app.core.config import settings
 
-client = OpenAI(api_key="")
+client = OpenAI(api_key=settings.API_KEY)
 
 
 def extract_field_from_document(document_text):
@@ -15,10 +15,14 @@ def extract_field_from_document(document_text):
         str: Extracted field value
     """
 
-    prompt = f"Extract the data from the following documents:\n\n{document_text}"
+    prompt = f"Extract structured shipping data from the following text:\n\n{document_text}\n\nReturn JSON only."
 
-    response = client.completions.create(model="text-davinci-003",
-                                         prompt=prompt,
-                                         max_tokens=100,
-                                         temperature=1)
-    return response.choices[0].text.strip()
+    response = client.chat.completions.create(
+        model="gpt-4o-mini",
+        messages=[
+            {"role": "system", "content": "You are an information extraction assistant."},
+            {"role": "user", "content": prompt}
+        ],
+        temperature=0
+    )
+    return response.choices[0].message.content
