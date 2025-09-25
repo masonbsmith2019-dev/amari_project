@@ -1,6 +1,7 @@
 import PyPDF2
 import os
 from typing import Optional, List
+from PyPDF2 import PdfReader
 
 def extract_text_from_pdf(file_path: str) -> str:
     """
@@ -12,9 +13,9 @@ def extract_text_from_pdf(file_path: str) -> str:
     Returns:
         str: Extracted text from the PDF file
     """
-    text = ""
-    with open(file_path, "rb") as file:
-        reader = PyPDF2.PdfFileReader(file)
+    text_parts = []
+    with open(file_path, "rb") as fh:
+        reader = PdfReader(fh)
         for page in reader.pages:
-            text += page.extract_text()
-    return text
+            text_parts.append(page.extract_text() or "")
+    return "\n".join(text_parts)

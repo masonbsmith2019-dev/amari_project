@@ -1,0 +1,51 @@
+[XLSX:Demo-Invoice-PackingList_1.xlsx][SHEET:Invoice]
+Commercial Invoice							
+INV.NO.:	INV100000LAX						
+B/L NO.:	ZMLU34110002						
+SHIPPER:	CHINA ABRASIVES EXPORT CORPORATION						
+ADDRESS：	183 ZHONG YUAN WEST ROAD						
+SHIP TO：	KABOFER TRADING INC			CNTR NO	MSCU1234567		
+S.No.	Description 描述	Qty (Pcs) 数量
+(个)	Unit Value (USD) 单价	Total Value (USD)	HS code 海关编码		
+1	Table Toy	932	1	932	8424899000		
+2	Headphones	10188	0.06	611.28	8504409580		
+3	STORAGE BOX	4653	0.5	2326.5	8518302000		
+4	Party Supply	5889	0.33	1943.3700000000001	9505.90.6000		
+5	Bath brush	543	0.6	325.8	9603.29.8010		
+6	StICKER	736	0.03	22.08	4821104000		
+7	Hair brush	3466	1.53	5302.9800000000005	9603.29.3000		
+8	PINS	9555	0.01	95.55	7319.90.9000		
+9	Plastic cup	93	0.63	58.59	3924.10.4000		
+10	Hand fan	551	0.97	534.47	6702.90.3500		
+11	Phone COVER	3901	1.02	3979.02	4202.92.9700		
+12	Storage bag	1200	1.02	1740	6305900000		
+13	Sticker	2000	1.02	200	4802543100		
+14	Bottle opener	2000	1.02	1000	7323930080		
+15	Light bulb	1864	1.02	279.6	8539228060		
+16	pendant lights	30	1.02	360	9405198010		
+17	Cup mat	5000	1.02	3500	3924901050		
+18	nail file	2000	1.02	200	8214203000		
+		52601		23211.239999999998			
+[XLSX:Demo-Invoice-PackingList_1.xlsx][SHEET:包装清单 List]
+Packing List				
+S.No.	Description 描述	Qty (Pcs) 数量
+(个)	Total Gross Weight (KG)	
+1	Table Toy	932	464.3	
+2	Headphones	10188	34.5	
+3	STORAGE BOX	4653	664.2	
+	Party Supply	5889		
+	Bath brush	543		
+4	StICKER	736	11.4	
+5	Hair brush	3466	32.8	
+6	PINS	9555	564.4	
+	Plastic cup	93		
+7	Hand fan	551	23.4	
+8	Phone COVER	3901	345.2	
+9	Storage bag	1200	71.4	
+10	Sticker	2000	52.4	
+11	Bottle opener	2000	167.8	
+12	Light bulb	1864	210.2	
+13	pendant lights	30	12.3	
+14	Cup mat	5000	180.3	
+15	nail file	2000	88.2	
+		54601	2922.8
